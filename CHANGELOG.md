@@ -8,11 +8,14 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+### Changed
+
+- The README pins `v0.2.0` in the install command, uses examples that return results, and lists the functions.
+
 ### Added
 
 - Template adoption: adopt ai-project-template v0.6.0 with project infrastructure,
   CI quality gates, OMP agent framework, dev container, and reference documentation
-
 
 ## [0.2.0] - 2026-05-03
 
