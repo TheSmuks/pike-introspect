@@ -8,9 +8,11 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.2.1] - 2026-12-26
+
 ### Changed
 
-- The README pins `v0.2.0` in the install command, uses examples that return results, and lists the functions.
+- The README pins the version in the install command, uses examples that return results, and lists the functions.
 
 ### Added
 

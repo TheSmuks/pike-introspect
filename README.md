@@ -29,10 +29,10 @@ Install it with [pmp](https://github.com/TheSmuks/pmp), the Pike package manager
 
 ```bash
 pmp init     # only if the project has no pike.json yet
-pmp install "github.com/TheSmuks/pike-introspect#v0.2.0"
+pmp install "github.com/TheSmuks/pike-introspect#v0.2.1"
 ```
 
-Keep the `#v0.2.0`. An older tag is named `v1.0.0`, so without a version pmp picks that one, and it lacks source locations and `resolve_symbol`.
+Keep the `#v0.2.1`. An older tag is named `v1.0.0`, so without a version pmp picks that one, and it lacks source locations and `resolve_symbol`.
 
 You need Pike 8.0.
 

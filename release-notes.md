@@ -1,3 +1,9 @@
+## v0.2.1 (2026-12-26)
+
+Documentation only. The module is the same as in v0.2.0.
+
+- The README pins the version in the install command, uses examples that return results, and lists the functions.
+
 ## v0.2.0 (2026-05-03)
 
 ### Features
